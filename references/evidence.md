@@ -38,3 +38,7 @@
 > 回顾：点积把对应分量的乘积求和，在这里给查询和键打分。[D2L §2.3，向量点积](https://d2l.ai/chapter_preliminaries/linear-algebra.html)（若有旧课，在此加上实际课件链接）。缩放点积注意力将这些分数除以 √dₖ 再应用 softmax。[Vaswani 等，2017，§3.2.1](https://arxiv.org/abs/1706.03762)
 
 图源署名示例字段：图名、原作者、原始页、许可版本与链接、是否裁剪或翻译。参见 [Creative Commons 署名建议](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution)。
+
+## 时效性分层与更新
+
+把知识标为 `stable`、`versioned` 或 `emerging`：数学定义和已确立的基础机制通常是 stable；API、模型权重、软件、价格、许可和评测是 versioned；前沿能力、产业判断和未定研究结论是 emerging。使用 versioned/emerging 内容前核对发布日期、访问日期、版本、原始来源和适用范围，在正文或台账标注；不要用新页面静默改写历史实验。若新证据改变了前置关系或结论强度，保留旧内容的历史状态，登记影响课程、是否需要复习和迁移验证。stable 内容不因“有新闻”重写，除非出现可靠反例、定义修正或教学错误。
